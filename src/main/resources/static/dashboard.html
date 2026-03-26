@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashContainer">
+        <div class="dashNavbar">
+        <!-- 1)Going to add Careerlink,search bar,profile,Post Something -->
+         <div class="dashLeft">
+            <div class="dashName">
+                <p>Career Link</p>
+            </div>
+            <div class="dashPost hoverable" id="postJobBtn">
+                <p>Post A Job</p>
+            </div>
+         </div>
+         <div class="dashRight">
+            <div class="dashSearch">
+                <input type="text" id="dashSearchInput" placeholder="Enter the domain here">
+                <img src="dashSearch.png" alt="dashSearch" id="searchIcon" class="dash Icon1">
+                
+            </div>
+            <div class="dashProfile">
+                <img src="dashProfile.png" alt="dashProfile" class="dash Icon2">
+
+            </div>
+         </div>
+     </div>
+    <div class="UserProfile">
+       <p>Name: <span id="userName"></span></p>
+       <p>Email: <span id="userEmail"></span></p>
+       <p>Phone No: <span id="userPhNo"></span></p>
+       <p>City: <span id="userCity"></span></p>
+       <p>State: <span id="userState"></span></p>
+       <p id="resumeField" style="display:none;">
+         Uploaded Resume: <a id="resumeLink" href="#" target="_blank"></a>
+       </p>
+
+        <input type="file" id="resumeUpload" style="display:none;" accept=".pdf,.doc,.docx">
+       <button id="editBtn">Edit</button>
+       <button id="saveBtn" style="display:none;">Save</button>
+       <button id="cancelBtn" style="display:none;">Cancel</button>
+    </div>
+     <div class="dashMain" id="mainPage">
+        <!-- <div class="leftMain">
+
+        </div> -->
+        <div class="rightMain" id="jobList">
+            
+        </div>
+     </div>
+     <div id="dashboardMessage"></div>
+     <div class="jobFormPage" id="jobFormPage">
+            <!-- <h2>Post a Job</h2> -->
+            <form id="jobForm">
+                <input type="text" placeholder="Company Name" required id="companyName">
+                <input type="text" placeholder="Role" required id="role">
+                <textarea placeholder="Description" required id="description"></textarea>
+                <input type="text" placeholder="Required Skills" required id="requiredSkills">
+                <input type="text" placeholder="Address" required id="address">
+                <input type="text" placeholder="Website Link" required id="website">
+                <button id="postJobBtn2" type="submit">Post</button>
+
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>    
+</body>
+</html>

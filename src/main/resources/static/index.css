@@ -1,0 +1,201 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body {
+  background: #f3f2ef;
+}
+
+.dashContainer{
+    height:100vh;
+}
+.dashNavbar{
+    background: linear-gradient(90deg, rgba(255, 94, 98, 0.7), rgba(255, 195, 113, 0.7));
+    backdrop-filter: blur(10px);
+    color: white;
+    height:13%;
+    display:flex;
+    justify-content:space-between;
+}
+.dashLeft{
+    width:50%;
+    font-size:35px;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.dashRight{
+    width:50%;
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+}
+.dash{
+    width:35%;
+}
+.hoverable {
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.hoverable:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+.dashMain{
+    display :flex;
+    padding :2%;
+    height:87%;
+    gap:1%;
+}
+.leftMain{
+    width:25%;
+    height:100%;
+    border: 2px solid black;
+    border-radius: 3%;
+}
+.rightMain{
+    width:75%;
+    height:100%;
+    border: 2px solid black;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f3f2ef;
+    font-family: Arial, sans-serif;
+}
+
+.dashContainer {
+    height: 100vh;
+}
+
+.dashNavbar {
+    background: linear-gradient(90deg, rgba(255, 94, 98, 0.7), rgba(255, 195, 113, 0.7));
+    backdrop-filter: blur(10px);
+    color: white;
+    height: 13%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.dashLeft {
+    width: 50%;
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.dashRight {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dash {
+    width: 35%;
+}
+
+.hoverable {
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.hoverable:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.dashMain {
+    display: flex;
+    padding: 2%;
+    height: 87%;
+    gap: 1%;
+}
+
+.leftMain {
+    width: 25%;
+    height: 100%;
+    border: 2px solid black;
+    border-radius: 3%;
+}
+
+.rightMain {
+    width: 75%;
+    height: 100%;
+    border: 2px solid black;
+}
+
+/* ===== Job Form Page ===== */
+.jobFormPage{
+    display: none;
+    /* position: fixed; */
+    /* top: 0;
+    left: 0; */
+    width: 100vw;
+    height: 100vh;
+    background: rgba(243, 242, 239, 0.95);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* 
+.jobFormPage h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: #333;
+} */
+
+.jobFormPage form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.jobFormPage input,
+.jobFormPage textarea{
+    width: 100%; /* full width of form */
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    resize: none; /* prevent resizing for textarea */
+}
+
+#description {
+    height: 120px; 
+}
+
+#requiredSkills {
+    height: 80px;
+}
+
+.jobFormPage button{
+    margin-left:25%;
+    width:50%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, rgba(255,94,98,0.7), rgba(255,195,113,0.7));
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.jobFormPage button:hover {
+    opacity: 0.9;
+}
